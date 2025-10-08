@@ -1,0 +1,648 @@
+{
+  "cookies": [
+    {
+      "name": "sbjs_migrations",
+      "value": "1418474375998%3D1",
+      "domain": ".fleetio.com",
+      "path": "/",
+      "expires": 1775505624,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "sbjs_current_add",
+      "value": "fd%3D2025-10-08%2020%3A00%3A24%7C%7C%7Cep%3Dhttps%3A%2F%2Fsecure.fleetio.com%2Fusers%2Fsign_in%7C%7C%7Crf%3D%28none%29",
+      "domain": ".fleetio.com",
+      "path": "/",
+      "expires": 1775505624,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "sbjs_first_add",
+      "value": "fd%3D2025-10-08%2020%3A00%3A24%7C%7C%7Cep%3Dhttps%3A%2F%2Fsecure.fleetio.com%2Fusers%2Fsign_in%7C%7C%7Crf%3D%28none%29",
+      "domain": ".fleetio.com",
+      "path": "/",
+      "expires": 1775505624,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "sbjs_current",
+      "value": "typ%3Dtypein%7C%7C%7Csrc%3D%28direct%29%7C%7C%7Cmdm%3D%28none%29%7C%7C%7Ccmp%3D%28none%29%7C%7C%7Ccnt%3D%28none%29%7C%7C%7Ctrm%3D%28none%29",
+      "domain": ".fleetio.com",
+      "path": "/",
+      "expires": 1775505624,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "sbjs_first",
+      "value": "typ%3Dtypein%7C%7C%7Csrc%3D%28direct%29%7C%7C%7Cmdm%3D%28none%29%7C%7C%7Ccmp%3D%28none%29%7C%7C%7Ccnt%3D%28none%29%7C%7C%7Ctrm%3D%28none%29",
+      "domain": ".fleetio.com",
+      "path": "/",
+      "expires": 1775505624,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "sbjs_udata",
+      "value": "vst%3D1%7C%7C%7Cuip%3D%28none%29%7C%7C%7Cuag%3DMozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F141.0.7390.37%20Safari%2F537.36",
+      "domain": ".fleetio.com",
+      "path": "/",
+      "expires": 1775505624,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "sbjs_session",
+      "value": "pgs%3D1%7C%7C%7Ccpg%3Dhttps%3A%2F%2Fsecure.fleetio.com%2Fusers%2Fsign_in",
+      "domain": ".fleetio.com",
+      "path": "/",
+      "expires": 1759955424,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "cf_clearance",
+      "value": "uvCpi09a279yHpsNQUGCdCwN2UWb7QpyQ6VfDwYJP5s-1759953626-1.2.1.1-xuuxoIRpcNJUJ7u.PJL3fnThwZH7dx4.4Ellb4au2IuDh6VTpD7edugFnAXiFn.ej0HHOaPgpqcLfeb1VUrE29NzG.qGZOkjsS9hHLVKW4.uM5ABv0GcVRPFiRv_w1WciZVuLLCtBPIHM4unntAJ5YKp1a0wUM7POA0yVui44NO.38.WALKJd1UU9kbjbsoxhlVUxOcJop1qMS44otMCLYB.Y.ttNCAysw_kNfa_Sr8",
+      "domain": ".fleetio.com",
+      "path": "/",
+      "expires": 1791489626.322409,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None",
+      "partitionKey": "https://fleetio.com",
+      "_crHasCrossSiteAncestor": false
+    },
+    {
+      "name": "_ga",
+      "value": "GA1.1.1982531334.1759953628",
+      "domain": ".fleetio.com",
+      "path": "/",
+      "expires": 1794513627.837926,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_ga_ZC8XB7VLKH",
+      "value": "GS2.1.s1759953627$o1$g0$t1759953628$j59$l0$h0",
+      "domain": ".fleetio.com",
+      "path": "/",
+      "expires": 1794513628.238857,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "ajs_anonymous_id",
+      "value": "5340e911-3ffc-4231-bdbc-13abb8e28594",
+      "domain": ".fleetio.com",
+      "path": "/",
+      "expires": 1791489651,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "muc_ads",
+      "value": "cdad9c66-2d56-45a8-be0c-24135c5e9e6a",
+      "domain": ".t.co",
+      "path": "/",
+      "expires": 1794513631.334965,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "guest_id_marketing",
+      "value": "v1%3A175995363178866715",
+      "domain": ".twitter.com",
+      "path": "/",
+      "expires": 1794513631.338881,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "guest_id_ads",
+      "value": "v1%3A175995363178866715",
+      "domain": ".twitter.com",
+      "path": "/",
+      "expires": 1794513631.339017,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "guest_id",
+      "value": "v1%3A175995363178866715",
+      "domain": ".twitter.com",
+      "path": "/",
+      "expires": 1794513631.339423,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "personalization_id",
+      "value": "\"v1_w//+N1fCbu+caDBmkhog4Q==\"",
+      "domain": ".twitter.com",
+      "path": "/",
+      "expires": 1794513631.341932,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "li_sugr",
+      "value": "a0544353-145e-4480-bf18-b13a96e1b259",
+      "domain": ".linkedin.com",
+      "path": "/",
+      "expires": 1767729632.397662,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "bcookie",
+      "value": "\"v=2&76696160-c82f-4110-8970-9c4a6f92ab92\"",
+      "domain": ".linkedin.com",
+      "path": "/",
+      "expires": 1791489632.397777,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "lidc",
+      "value": "\"b=VGST09:s=V:r=V:a=V:p=V:g=3312:u=1:x=1:i=1759953631:t=1760040031:v=2:sig=AQEbQr6lZRY8gjljaYKryGrWgafnYh3b\"",
+      "domain": ".linkedin.com",
+      "path": "/",
+      "expires": 1760040031.41424,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "UserMatchHistory",
+      "value": "AQLbMN8DRuZ-UgAAAZnFaTskDiaVd1Pv05lkiQJgQoWluglHHtymKrcvEng2Ca4tdEtlGs8NkSgmVA",
+      "domain": ".linkedin.com",
+      "path": "/",
+      "expires": 1762545631.591088,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "AnalyticsSyncHistory",
+      "value": "AQKctii7Pl5vjAAAAZnFaTskqaNr_gSdL2JKwPK8N71Ux9QAZfhhxGh4e_4DLhyngaZSMXMXaSWHK3o8tSpkIA",
+      "domain": ".linkedin.com",
+      "path": "/",
+      "expires": 1762545631.591138,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "bscookie",
+      "value": "\"v=1&2025100820003255f14c11-e3b3-47e6-897f-bfe4b211bd3dAQHF8Rc1FraZKgKK5plynWDwmzOoKMW5\"",
+      "domain": ".www.linkedin.com",
+      "path": "/",
+      "expires": 1791489631.998504,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "__cf_bm",
+      "value": "6SEHSjiCP5rU06tamU_8u6E4_bxcSEa6Rj3Jeh19hUU-1759953632-1.0.1.1-MD9envr8JgI2zHAWpk2XvuJbTcYRPyfYGpmODADZAd2GnUSVX.SghhH.jMLLVy111.nM.I5wyIVMoCtENYCtDc6VYmHIB18Iq6InXo1g_G4",
+      "domain": ".linkedin.com",
+      "path": "/",
+      "expires": 1759955431.998607,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_fbp",
+      "value": "fb.1.1759953632432.861558436520660188",
+      "domain": ".fleetio.com",
+      "path": "/",
+      "expires": 1767729636,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "MUID",
+      "value": "239DFA27F89B67C537BAEC58F9E46634",
+      "domain": ".bing.com",
+      "path": "/",
+      "expires": 1793649633.951182,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "MR",
+      "value": "0",
+      "domain": ".bat.bing.com",
+      "path": "/",
+      "expires": 1760558432.899713,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_cs_c",
+      "value": "0",
+      "domain": ".fleetio.com",
+      "path": "/",
+      "expires": 1794117632,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "CLID",
+      "value": "c6b8c1c38fbd4bddba284273e67683cc.20251008.20261008",
+      "domain": "www.clarity.ms",
+      "path": "/",
+      "expires": 1791489633.087321,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_hp2_ses_props.3735544073",
+      "value": "%7B%22ts%22%3A1759953632278%2C%22d%22%3A%22secure.fleetio.com%22%2C%22h%22%3A%22%2Fusers%2Fsign_in%22%7D",
+      "domain": ".fleetio.com",
+      "path": "/",
+      "expires": 1759955449,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_clck",
+      "value": "vuvo59%5E2%5Efzz%5E0%5E2107",
+      "domain": ".fleetio.com",
+      "path": "/",
+      "expires": 1791489633,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_clsk",
+      "value": "1suyu61%5E1759953633904%5E1%5E1%5Ei.clarity.ms%2Fcollect",
+      "domain": ".fleetio.com",
+      "path": "/",
+      "expires": 1760040033,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "MR",
+      "value": "0",
+      "domain": ".c.bing.com",
+      "path": "/",
+      "expires": 1760558433.951882,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "SRM_B",
+      "value": "239DFA27F89B67C537BAEC58F9E46634",
+      "domain": ".c.bing.com",
+      "path": "/",
+      "expires": 1793649633.952134,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "SM",
+      "value": "C",
+      "domain": ".c.clarity.ms",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "MUID",
+      "value": "239DFA27F89B67C537BAEC58F9E46634",
+      "domain": ".clarity.ms",
+      "path": "/",
+      "expires": 1793649634.026033,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "MR",
+      "value": "0",
+      "domain": ".c.clarity.ms",
+      "path": "/",
+      "expires": 1760558434.026259,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "ANONCHK",
+      "value": "0",
+      "domain": ".c.clarity.ms",
+      "path": "/",
+      "expires": 1759954234.026394,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_uetsid",
+      "value": "729016d0a48111f09222bb27484d606d",
+      "domain": ".fleetio.com",
+      "path": "/",
+      "expires": 1760040034,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_uetvid",
+      "value": "72903190a48111f0b3698701609cf582",
+      "domain": ".fleetio.com",
+      "path": "/",
+      "expires": 1793649634,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "IDE",
+      "value": "AHWqTUnGImT8yY_zC1IN-gZaJ1LQDBm9qbSQcRYYWm-v4vZER-BmUjMc7S_5m9vS",
+      "domain": ".doubleclick.net",
+      "path": "/",
+      "expires": 1794513635.049424,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_gcl_au",
+      "value": "1.1.772219455.1759953631.402508831.1759953635.1759953637",
+      "domain": ".fleetio.com",
+      "path": "/",
+      "expires": 1767729631,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "remember_user_token",
+      "value": "eyJfcmFpbHMiOnsibWVzc2FnZSI6Ilcxc3lNelF4TmpNeVhTd2lPRFJrTkRVNU5XRTRNV1UzWVRSaU1UVXhNMlJoWW1FMU5XVTBNVEVpTENJeE56VTVPVFV6TmpNNExqZ3hNak0zTURVaVhRPT0iLCJleHAiOiIyMDI1LTEwLTIyVDIwOjAwOjM4LjgxMloiLCJwdXIiOiJjb29raWUucmVtZW1iZXJfdXNlcl90b2tlbiJ9fQ%3D%3D--05f1049d20894267a04c43d6baa874a0844c69e8efdedcf8e54c2ec027e80ba7",
+      "domain": "secure.fleetio.com",
+      "path": "/",
+      "expires": 1761163238.449509,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "fleetio_session_exists",
+      "value": "1",
+      "domain": ".fleetio.com",
+      "path": "/",
+      "expires": 1791489652.424523,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_dd_s",
+      "value": "aid=7cc7a707-2774-49f5-8260-abfa5035ddb3&rum=2&id=cb11282f-4dbd-49c5-8e44-c1d18c4f1571&created=1759953623623&expire=1759954540851",
+      "domain": "secure.fleetio.com",
+      "path": "/",
+      "expires": 1791489640,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Strict"
+    },
+    {
+      "name": "ajs_user_id",
+      "value": "2341632",
+      "domain": ".fleetio.com",
+      "path": "/",
+      "expires": 1791489651,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "ajs_group_id",
+      "value": "545343",
+      "domain": ".fleetio.com",
+      "path": "/",
+      "expires": 1791489643,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_hp2_id.3735544073",
+      "value": "%7B%22userId%22%3A%225264776080377801%22%2C%22pageviewId%22%3A%22390795140335304%22%2C%22sessionId%22%3A%223713063650157283%22%2C%22identity%22%3A%222341632%22%2C%22trackerVersion%22%3A%224.0%22%2C%22identityField%22%3Anull%2C%22isIdentified%22%3A1%7D",
+      "domain": ".fleetio.com",
+      "path": "/",
+      "expires": 1794031249,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_cs_id",
+      "value": "dd248e57-ca67-a453-ea10-453049d4e308.1759953632.1.1759953650.1759953632.1744645027.1794117632967.1.x",
+      "domain": ".fleetio.com",
+      "path": "/",
+      "expires": 1794117632,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "ak_eu_1aPu6I",
+      "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyIkIjpbMSwiMjM0MTYzMiJdLCJpYXQiOjE3NTk5NTM2NTB9.ictLkT0dVDKeLhZIuqJ008gNhsJmuJHC6jUABIHVRlM",
+      "domain": "announcekit.co",
+      "path": "/",
+      "expires": 1791489649.561785,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "XSRF-TOKEN",
+      "value": "SXy7ssZfq3SY_eIqzpRCfcmUrVTLCDFsXNnCuLKpq1qXV6ohX0j0srk5OpjHnfJtLBOYpkyANvkIDTLe97EKLQ",
+      "domain": "secure.fleetio.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_fleetio_session",
+      "value": "%2Fn%2BAmXl8h2Ux36OKRTZYDb0Gid24g%2B3NfjcNUB1GP7vRdEmlaTgB7se%2F1annn5zS0ufDeYWE7ubWEMK%2FCNVsHLk8u0WmtfndYAkgvJN%2F7Ylo47ZVKd8kPrmUT1ir1rRMoyA%2BeS1fWsf48at7mFO7L5MqCcaHb0orSHwZdnWHt7JsQ9Vw9ihxtgEv2fwelAtkc7G%2Byb3efGnri5OmmgrJI4zsfWC0zgSlE0YDMb3AxSUdOEntjorHFPyMn6LdnTKQZZSVd9Bsw6Uj9fa%2Fbrpu%2BY8dn7b8ckTam1hSaKYes18zdPptuSANs2VxutXrRDS9My5IWT1Q1Evqc75eG%2FFvqvZKuzi7z%2FaanN9Io1y%2FJTgnLPhxRI3xTC8pZu%2BBeVZKckXxwlTgX%2BOsQ%2BnvlXz0VEUkOgxAZj92taBizX08m65p34I3Jt%2FkfDCWUjoy02AJSlMshWAKRYtac84X1mUStYNJwLVdLogcC%2FJOtVQ4MVwoy7tDUl6bW0bZn7kuCyrmSSF9K2qRoh%2Fn14BeQbrI0veRyLhRvu1pJlbD5kWsy0A1%2Fn%2BjA1g3YbPZtZi1j7wNSsOaQndKtkeZtO0UNdxPFdaDMac%3D--LZJnTnStuI%2Bcumtu--bECsIUGR%2FakALIoIb8tNJg%3D%3D",
+      "domain": "secure.fleetio.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_cs_s",
+      "value": "3.5.U.9.1759955453071",
+      "domain": ".fleetio.com",
+      "path": "/",
+      "expires": 1759955453,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://secure.fleetio.com",
+      "localStorage": [
+        {
+          "name": "pusherTransportTLS",
+          "value": "{\"timestamp\":1759953653060,\"transport\":\"ws\",\"latency\":3736,\"cacheSkipCount\":0}"
+        },
+        {
+          "name": "ajs_group_id",
+          "value": "\"545343\""
+        },
+        {
+          "name": "_uetvid_exp",
+          "value": "Mon, 02 Nov 2026 20:00:34 GMT"
+        },
+        {
+          "name": "ajs_group_properties",
+          "value": "{\"name\":\"Drew Test\",\"address_city\":\"Phoenix\",\"address_country\":\"US\",\"address_postal_code\":\"85001\",\"address_state\":\"Arizona\",\"created_at\":1759526915,\"url_token\":\"98a594da7d\",\"industry\":\"transportation_and_logistics\",\"monthly_spend\":0,\"vehicles_count\":1,\"parts_count\":0,\"fleet_size_range\":\"100-499\",\"has_ai_transaction\":false,\"first_visit_data_type\":\"referral\",\"signup_visit_data_type\":\"referral\",\"first_visit_data_source\":\"search.brave.com\",\"signup_visit_data_source\":\"search.brave.com\",\"first_visit_data_medium\":\"referral\",\"signup_visit_data_medium\":\"referral\",\"first_visit_data_campaign\":\"(none)\",\"signup_visit_data_campaign\":\"(none)\",\"first_visit_data_content\":\"/\",\"signup_visit_data_content\":\"/\",\"first_visit_data_term\":\"(none)\",\"signup_visit_data_term\":\"(none)\",\"first_visit_data_time_in_utc\":\"2025-10-03T21:23:57Z\",\"signup_visit_data_time_in_utc\":\"2025-10-03T21:23:57Z\",\"first_visit_data_referer\":\"https://search.brave.com/\",\"signup_visit_data_referer\":\"https://search.brave.com/\",\"first_visit_data_entrance_point\":\"https://www.fleetio.com/register\",\"signup_visit_data_entrance_point\":\"https://www.fleetio.com/register\",\"fl_manage_plan\":\"Professional 5 Annual\",\"fl_manage_monthly_spend\":35,\"fl_manage_status\":\"trialing\",\"fl_manage_balance\":0,\"fl_manage_trial_started_at\":1759526922,\"fl_manage_trial_ended_at\":1760736522,\"fl_manage_current_period_started_at\":1759526922,\"fl_manage_current_period_ends_at\":1760736522,\"fl_manage_payment_type\":\"\",\"fl_manage_payment_collection_method\":\"automatic\"}"
+        },
+        {
+          "name": "sprig.anon.env.vid.map",
+          "value": "{\"N4PtlVQG7ZzS\":\"284feb17-a018-42bc-b66f-a01072ecda2b\"}"
+        },
+        {
+          "name": "_gcl_ls",
+          "value": "{\"schema\":\"gcl\",\"version\":1,\"gcl_ctr\":{\"value\":{\"value\":0,\"timeouts\":0,\"creationTimeMs\":1759953631385},\"expires\":1767729631385}}"
+        },
+        {
+          "name": "chmln:l.C.d",
+          "value": "{\"profile\":{\"M\":\"Profile\",\"attributes\":{\"id\":\"68de853252b3ab0031a22121\",\"uid\":\"2341632\"}}}"
+        },
+        {
+          "name": "_uetsid",
+          "value": "729016d0a48111f09222bb27484d606d"
+        },
+        {
+          "name": "{announcekit}:9536",
+          "value": "{\"$source\":\"localstorage\",\"lastRead\":1759856700976}"
+        },
+        {
+          "name": "userleap.ids",
+          "value": "{\"N4PtlVQG7ZzS\":{\"sampled\":null,\"vid\":\"f04e61f6-aadd-4cac-8178-ffab1e1dab1b\",\"trackStartUrl\":\"https://secure.fleetio.com/98a594da7d/getting_started/overview\",\"token\":\"tokenNotNeeded\",\"aid\":\"5340e911-3ffc-4231-bdbc-13abb8e28594\",\"uid\":\"2341632\"}}"
+        },
+        {
+          "name": "lastExternalReferrerTime",
+          "value": "1759953632412"
+        },
+        {
+          "name": "_uetsid_exp",
+          "value": "Thu, 09 Oct 2025 20:00:34 GMT"
+        },
+        {
+          "name": "_uetvid",
+          "value": "72903190a48111f0b3698701609cf582"
+        },
+        {
+          "name": "lastExternalReferrer",
+          "value": "empty"
+        },
+        {
+          "name": "00Df4000003kdhK_WEB_STORAGE",
+          "value": "{}"
+        },
+        {
+          "name": "li_adsId",
+          "value": "42324146-290f-4089-a466-8ce8e1e3936f"
+        },
+        {
+          "name": "ajs_anonymous_id",
+          "value": "\"5340e911-3ffc-4231-bdbc-13abb8e28594\""
+        },
+        {
+          "name": "ajs_user_id",
+          "value": "\"2341632\""
+        },
+        {
+          "name": "ajs_user_traits",
+          "value": "{\"email\":\"drewilliam13@gmail.com\",\"username\":null,\"time_zone\":\"Arizona\",\"marketing_email_subscriber\":true,\"created_at\":1759526627,\"confirmed_at\":1759526635,\"sign_in_count\":55,\"current_sign_in_at\":1759953638,\"last_sign_in_at\":1759948316,\"locale\":\"en\",\"translation_support\":false,\"heap-session-replay-opt-in\":false,\"submitted_inspection_form_redesign\":true,\"ff-new-map-marker\":false,\"go_ld_test_check\":false,\"ff_go_lazy_loading\":true,\"ff_supported_translations\":[],\"ff_getting_started_goals\":true,\"content-square-tracking\":true,\"ff_motive_fuel_sync\":true,\"ff_disable_bitmap_scan\":true,\"ff_parts_lifo_fifo_to_average\":false,\"limited_admin_permissions\":true,\"ff_multi_user_inspection_forms\":false,\"ff_ro_smart_assessment\":false,\"ff_ai_exploration\":false,\"datadog_enabled\":false,\"ff_geotab_addin\":true,\"warranty\":false,\"ff_assigned_tasks_growth_test\":false,\"ff_integration_directory_phase_one\":true,\"tire_management_inspections\":true,\"ff_reminders_for_tools_v1\":false,\"ff_issue_service_reminder_shop_network_resolution\":true,\"heap-session-replay\":false,\"ff_edit_msi_service_entry_discount\":false,\"geotab_external_dvir_resolution\":true,\"ff_engine_transmission_details_service_program_rules\":false,\"ff_drag_and_drop\":true,\"ff_telematics_devices_show_last_communicated\":false,\"ff_vdp_dark_mode\":false,\"ff_exp_start_tools_trial_modal\":true,\"ff_outsourced_maintenance_dataset\":false,\"ff_edit_work_order_number_permission\":true,\"completion-meter-on-wo-form\":true,\"lunch\":false,\"ff_api_account_creation_bandit_plans\":false,\"ff_new_geotab_meter_logic\":false,\"ff_integrations_squad_hackathon2025\":false,\"use_fleetio_go_offline_url\":\"https://help.fleetio.com/s/article/Use-Fleetio-Go-Offline\",\"ff_show_unavailable_canadian_shops_go\":false,\"ff_upgrade_now_action_exp\":true,\"ff_professional_plan_case_study\":{\"enabled\":false},\"ff_exp_invite_from_inspection_onboarding\":true,\"web_locale\":false,\"warranties_mvp_1\":true,\"react_integration_settings\":true,\"ff_shop_network_personalized_landing_test\":true,\"ff_fuel_card_react_migration\":true,\"ff_self_serve_cancel\":false,\"ff_motive_v2_one_way_dvir\":false,\"ff_integrator_portal_oauth2_application_management\":false,\"ff_industry_trial_data\":false,\"ff_scheduled_wo_notifications\":true,\"homescreen-swiftui\":false,\"msi_fleetio_pay_shop_onboarding\":false,\"heap_core_sdk\":false,\"ff_warranty_templates_v2\":true,\"ff_dark_mode\":false,\"go_labs_enabled_features\":\"\",\"ff_exp_locked_state_shop_network_landing\":true,\"ff_show_wo_in_cal_exp\":true,\"ff_geotab_dvir_use_default_user\":false,\"ff_exp_non_enabled_shop_network\":true,\"ff_link_issue_to_shop_directory\":false,\"ff_msi_multiple_payment_types\":true,\"ff_simplified_shop_directory_search\":false,\"saml_diagnostics\":false,\"add_part_to_work_order_update\":false,\"ff_exp_plan_cards_redesign\":true,\"rich_text_editor\":false,\"ff_manual_capture_payment_intent\":false,\"ff_drivers_numbers\":false,\"ff_trial_box_book_demo\":true,\"work-order-line-item-form-redesign\":false,\"shops-tab-navigation\":false,\"go_ld_prod_check\":true,\"ff_workflow_to_unassign_operator\":false,\"ff_fleetio_pay_buyer_fee\":true,\"salesforce-in-app-messaging\":false,\"ff_property_management_categories_mobile\":false,\"ff_exp_shop_network_lp_testimonial\":false,\"ff_netsuite_flow\":false,\"ff_exp_getting_started_industry_specific\":true,\"ff_work_order_auto_save\":false,\"ff_caterpillar_ui\":true,\"eap-user-test-flag\":false,\"ff_service_reminder_improvements_v1\":false,\"ff_service_program_automation_plan_bypass\":false,\"clone-wos\":false,\"ff_workorders_edit_image_doc_preview\":false,\"go_settings_redesign\":false,\"sprig\":false,\"app_launches_before_push_prompt\":3,\"ff_exp_industry_specific_banners\":true,\"go_show_account_logo\":false,\"cb_charge_overview_v2\":false,\"ff_jobs_tracking_v2\":false,\"ff_canadian_msn\":true,\"ff_vehicle_system_labels\":true,\"homescreen_shortcuts\":false,\"ff_parts_tech_integration\":false,\"ff_fleetio_for_business_v1\":false,\"ff_issue_priority_bot\":false,\"ff_onboarding_widget_split_test\":true,\"equipment_qr_scan_v2\":true,\"ff_dashboard_v2\":false,\"ff_parts_labor_markup_mvp\":true,\"ff_gps_trackit_enhancements\":false,\"ugc-comments\":false,\"ff_ford_telematics_ready_to_migrate\":true,\"line_item_redesign\":true,\"translation_support_beta\":false,\"ff_allow_vehicle_disable_limits\":false,\"ff_smart_upload_service_entries_line_item_cost\":false,\"deeplinkingv2\":false,\"ff_filter_or_logic\":false,\"ff_sandbox_management\":false,\"ff_verizon_reveal_two_way_dvir\":false,\"ff_ford_telematics_ui\":true,\"ff_exp_shop_directory_overlay\":true,\"ff_use_ingest_for_faults\":false,\"ff_updated_network_statuses\":false,\"ff-track-inspection-type-duration\":false,\"ff_verizon_reveal_non_powered_assets\":false,\"ff_personalize_onboarding_tasks\":false,\"ff_service_reminder_assignments\":true,\"ff_use_cube_sensor_readings\":false,\"ff_warranties_vmrs\":true,\"test-feature-flag\":false,\"ff_samsara_reefer_equipment_dvirs\":true,\"motive_sync_assets\":true,\"ff_tire_management_v4\":true,\"ff_lifo_fifo_unused_po_delete\":true,\"go_labs\":false,\"warranties_mvp_2\":true,\"ff_plans_modal\":false,\"ff_exp_find_shops_modal\":true,\"provide_app_feedback\":true,\"import_vehicles_from_telematics\":false,\"ff_exp_add_on_feature_icon\":true,\"ff_jobs_tracking_v1\":false,\"tire_management_v3\":true,\"ff_geotab_skip_meters_from_unhealthy_devices\":false,\"eap-account-test-flag\":false,\"ff_workflows\":true,\"offline_inspections_v2\":true,\"ff_verizon_reveal_one_way_dvir\":true,\"ff_motor_pool_v1\":false,\"ff_shop_directory_filter_preferred\":true,\"ff_motive_twoway_dvir\":true,\"ro-notifications-empty-state\":true,\"ff_parts_warranties\":false,\"ff_exp_directory_flash_persistent_cta\":true,\"ff_fuel_master_integration\":true,\"account-signup-in-go\":false,\"ff_ro_historian\":false,\"ff_thought_spot_sage_search\":false,\"ff_network_status_update\":true,\"ff_parts_from_po_to_wo\":false,\"work_order_resource_scheduler\":true,\"ff_exp_shop_network_in_getting_started\":false,\"ff_issue_show_shop_network_nudge\":{\"enabled\":true,\"variant\":\"a\"},\"deep_linking_enabled_modules\":\"equipment,vehicle,work_order,vehicle_renewal_reminder,issue,service_reminder,part,fuel_entry,contact_renewal_reminder,inspection_inspection_reminder,charging_entry,purchase_order,service_entry,expense_entry,vendor\",\"ff_live_map_enabled\":false,\"ff_workramp_customer_training\":true,\"stateful_token_authentication\":false,\"go_dark_mode\":false,\"fullstory_account_blacklist\":\"360457, 56640\",\"ff_proxy_pay\":true,\"ff_vdp_api_key_index\":false,\"ff_vehicle_financial_fields\":false,\"ff_aa_dashboard_sharing\":false,\"ff_wo_inspections_linkage\":false,\"ff_fleetio_pay_wallet\":true,\"ff_exp_surface_premium_warranties\":false,\"ff_test_pricing_plan_targeting_abc\":false,\"ff_property_management\":false,\"ff_ford_pro_testflag\":false,\"ff_vdp_account_labels\":true,\"refund_fleetio_pay_platform_fee\":false,\"ff_warranty_templates_v3\":true,\"ff_property_management_categories\":false,\"ff_inspection_workflows_v2\":true,\"notification_settings_v2\":false,\"ff_smart_upload_bulk_service_entries\":true,\"warranties_index\":true,\"web-app-view\":false,\"scheduling-maintenance\":false,\"auto_void_fuel_meter_entries\":true,\"generated-api-client\":false,\"import_vehicles_from_telematics_bulk_action\":true,\"ff_settings_sidebar\":true,\"ff_key_customer\":false,\"ff_submitted_inspection_forms_bulk_delete\":true,\"ff_service_reminder_assignment_sms\":false,\"ff_mobile_inspections_ocr\":false,\"ff_cam_test\":false,\"ff_custom_field_vehicle_type_scope\":true,\"ff_my_feature_flag\":false,\"ff_john_deere_ui\":true,\"ff_i18n_for_user_content\":false,\"show_feature_flag_toggle\":false,\"mfa\":false,\"ff_ro_approval\":true,\"ff_vdp_role_management\":true,\"unseen_notification_count_new\":true,\"remember-users-saml-selection\":true,\"ff_share_shop_text_messages\":false,\"notifications-inbox-v2\":false,\"ff_email_wo_pdf\":false,\"ff_xlsx_exports\":true,\"ff_data_destinations\":false,\"ff_service_entries_document_ai\":false,\"ff_verizon_reveal_enhancements\":false,\"ff_vdp_azure_data_destination\":false,\"android_encrypted_preferences\":false,\"web-app-view-supported-routes\":\"\",\"fuel_cloud\":true,\"ff_go_msn_onboarding\":false,\"ff_search_vehicle_default\":false,\"ff_vendor_portal_user_management\":true,\"ff_location_geofencing_enabled\":false,\"ff_carpool_referral_ad\":true,\"ff_vdp_demo_account_status_column\":true,\"ff_vehicle_show_service_exp\":true,\"fullstory_enabled\":false,\"capture_performance_metrics\":false,\"ff_use_cache\":true,\"ff_create_tire_pressure_readings_from_last_sensor_values\":true,\"manage_fleetio_pay_bank_account\":false,\"automap_comdata_fuel_card_transactions_by_driver\":false,\"ff_canadian_shop_onboarding\":true,\"required_custom_fields\":false,\"ff_pre_post_trip_inspections\":false,\"ff_msn_cc_enablement_modal\":false,\"repair_order_status_notifications\":false,\"ff_vendor_portal_user_deactivation\":true,\"ff_notification_profiles\":false,\"camerax_android\":false,\"ff_smart_upload_for_inspections\":false,\"app_wait_for_startup\":false,\"ff_service_program_automation\":true,\"ff_cross_region_sharing\":true,\"ff_locked_tools_welcome_exp\":true,\"ff_organization_demo_accounts\":false,\"ff_canadian_msn_waitlist\":false,\"ff_vendor_portal_onboarding\":true,\"ff_vdp_regional_filtering\":false,\"ff_integrations_can_disable_locations\":true,\"mobile-motorpool\":\"edit\",\"ff_aa_premium\":true,\"ff_statements_api\":false,\"ff_service_entries_for_tools_v1\":true,\"ff_fleetio_pay_debit\":false,\"ff_accounts_new_v2\":true,\"ff_try_nav_icon\":true,\"samsara_trailer_meters\":false,\"warranties_new_ui\":true,\"go_enhanced_session_timeouts\":false,\"go_fleetio_academy\":false,\"chameleon_theme\":{\"fonts\":{\"paragraphColor\":\"252524\",\"headingColor\":\"252524\",\"linkColor\":\"00884B\",\"progress\":\"00884B\"},\"canvas\":{\"borderColor\":\"D4D4D4\",\"backgroundColor\":\"E7FAEC\",\"backgroundGradient1\":\"FFFFFF\",\"backgroundGradient2\":\"E7FAEC\",\"pointerColor\":\"D4D4D4\"},\"primaryButton\":{\"backgroundColor\":\"00884B\",\"backgroundHoverColor\":\"067A4A\",\"textColor\":\"FFFFFF\",\"borderColor\":\"00884B\"},\"secondaryButton\":{\"backgroundColor\":\"FFFFFF\",\"backgroundHoverColor\":\"F4F4F3\",\"textColor\":\"252524\",\"borderColor\":\"D5D5D4\"},\"trigger\":{\"fillColor\":\"00884B\",\"borderColor\":\"00884B\",\"textColor\":\"252524\"},\"dismiss\":{\"dismissColor\":\"252524\",\"dismissTimerColor\":\"00884B\"},\"widget\":{\"backgroundColor\":\"FFFFFF\",\"iconColor\":\"00884B\",\"textColor\":\"00884B\"}},\"name\":\"Drew Mc Daniel\",\"first_name\":\"Drew\",\"last_name\":\"Mc Daniel\",\"photo_url\":null,\"phone\":\"+16023804290\",\"user_type\":\"owner\",\"fuel_economy_unit\":\"mpg_us\",\"manage_plan_handle\":\"professional-5-annual\",\"permission_vehicles_create\":true,\"permission_vehicles_view_details\":true,\"permission_vehicles_view_financial_info\":true,\"permission_vehicles_view_custom_fields\":true,\"permission_vehicles_export_data\":true,\"permission_vehicles_edit\":true,\"permission_vehicles_archive_delete\":true,\"permission_vehicles_view_documents\":true,\"permission_vehicles_manage_documents\":true,\"permission_vehicles_manage_photos\":true,\"permission_vehicles_update_status\":true,\"permission_vehicles_manage_vehicle_assignment\":true,\"permission_equipments_create\":true,\"permission_equipments_view_details\":true,\"permission_equipments_view_financial_info\":true,\"permission_equipments_view_custom_fields\":true,\"permission_equipments_export_data\":true,\"permission_equipments_edit\":true,\"permission_equipments_archive_delete\":true,\"permission_equipments_view_documents\":true,\"permission_equipments_manage_documents\":true,\"permission_equipments_manage_photos\":true,\"permission_equipments_update_status\":true,\"permission_equipments_manage_assignments\":true,\"permission_meter_entries_create\":true,\"permission_meter_entries_view\":true,\"permission_meter_entries_export_data\":true,\"permission_meter_entries_edit\":true,\"permission_meter_entries_delete\":true,\"permission_fuel_entries_create\":true,\"permission_fuel_entries_view\":true,\"permission_fuel_entries_export_data\":true,\"permission_fuel_entries_edit\":true,\"permission_fuel_entries_delete\":true,\"permission_issues_create\":true,\"permission_issues_view_open\":true,\"permission_issues_view_resolved_or_closed\":true,\"permission_issues_export_data\":true,\"permission_issues_edit\":true,\"permission_issues_delete\":true,\"permission_issues_view_documents\":true,\"permission_issues_manage_documents\":true,\"permission_faults_view\":true,\"permission_faults_export_data\":true,\"permission_faults_ignore_codes\":true,\"permission_recalls_view\":true,\"permission_recalls_export_data\":true,\"permission_recalls_ignore\":true,\"permission_service_tasks_create\":true,\"permission_service_tasks_edit\":true,\"permission_service_tasks_archive_delete\":true,\"permission_service_entries_create\":true,\"permission_service_entries_view\":true,\"permission_service_entries_view_update_cost_information\":true,\"permission_service_entries_export_data\":true,\"permission_service_entries_edit\":true,\"permission_service_entries_delete\":true,\"permission_service_entries_view_documents\":true,\"permission_service_entries_manage_documents\":true,\"permission_warranties_create\":true,\"permission_warranties_view\":true,\"permission_warranties_export_data\":true,\"permission_warranties_edit\":true,\"permission_warranties_delete\":true,\"permission_warranties_view_documents\":true,\"permission_warranties_manage_documents\":true,\"permission_work_orders_create\":true,\"permission_work_orders_view_incomplete\":true,\"permission_work_orders_view_completed\":true,\"permission_work_orders_view_update_cost_information\":true,\"permission_work_orders_export_data\":true,\"permission_work_orders_edit\":true,\"permission_work_orders_manage_labor_time_entries\":true,\"permission_work_orders_edit_number\":true,\"permission_work_orders_delete\":true,\"permission_work_orders_view_documents\":true,\"permission_work_orders_manage_documents\":true,\"permission_inspections_view_submissions\":true,\"permission_inspections_export_data\":true,\"permission_inspections_edit_submissions\":true,\"permission_inspections_delete_submissions\":true,\"permission_inspections_manage_inspection_forms\":true,\"permission_inspections_manage_schedules\":true,\"permission_inspections_submit_inspections\":true,\"permission_msi_view_account_details\":true,\"permission_msi_view_account_summary\":true,\"permission_msi_view_repair_order_notifications\":true,\"permission_msi_view_statements\":true,\"permission_msi_view_transactions\":true,\"permission_msi_manage_payment_profile\":true,\"permission_msi_manage_ro_notifications\":true,\"permission_service_reminders_create\":true,\"permission_service_reminders_view\":true,\"permission_service_reminders_export_data\":true,\"permission_service_reminders_edit\":true,\"permission_service_reminders_delete\":true,\"permission_service_programs_create_update\":true,\"permission_service_programs_view\":true,\"permission_vehicle_renewal_reminders_create\":true,\"permission_vehicle_renewal_reminders_view\":true,\"permission_vehicle_renewal_reminders_export_data\":true,\"permission_vehicle_renewal_reminders_edit\":true,\"permission_vehicle_renewal_reminders_delete\":true,\"permission_contacts_create\":true,\"permission_contacts_view_basic_info\":true,\"permission_contacts_view_contact_and_personal_info\":true,\"permission_contacts_view_custom_fields\":true,\"permission_contacts_export_data\":true,\"permission_contacts_edit\":true,\"permission_contacts_archive_delete\":true,\"permission_contacts_view_documents\":true,\"permission_contacts_manage_documents\":true,\"permission_contacts_manage_photos\":true,\"permission_contact_renewal_reminders_create\":true,\"permission_contact_renewal_reminders_view\":true,\"permission_contact_renewal_reminders_export_data\":true,\"permission_contact_renewal_reminders_edit\":true,\"permission_contact_renewal_reminders_delete\":true,\"permission_vendors_create\":true,\"permission_vendors_view\":true,\"permission_vendors_export_data\":true,\"permission_vendors_edit\":true,\"permission_vendors_delete\":true,\"permission_vendors_view_documents\":true,\"permission_vendors_manage_documents\":true,\"permission_vendors_manage_photos\":true,\"permission_parts_inventory_create_parts\":true,\"permission_parts_inventory_view_part_details\":true,\"permission_parts_inventory_view_part_activity\":true,\"permission_parts_inventory_export_data\":true,\"permission_parts_inventory_edit_parts\":true,\"permission_parts_inventory_archive_delete_parts\":true,\"permission_parts_inventory_view_documents\":true,\"permission_parts_inventory_manage_documents\":true,\"permission_parts_inventory_update_inventory_quantities\":true,\"permission_purchase_orders_create_update\":true,\"permission_purchase_orders_view\":true,\"permission_purchase_orders_export_data\":true,\"permission_purchase_orders_delete\":true,\"permission_purchase_orders_receive\":true,\"permission_purchase_orders_approve\":true,\"permission_reports_vehicles\":true,\"permission_reports_contacts\":true,\"permission_reports_parts\":true,\"permission_reports_view_external_reports\":true,\"permission_reports_shared\":true,\"permission_places_create\":true,\"permission_places_view\":true,\"permission_places_export_data\":true,\"permission_places_edit\":true,\"permission_places_delete\":true,\"permission_location_entries_create\":true,\"permission_location_entries_view\":true,\"permission_location_entries_edit\":true,\"permission_location_entries_delete\":true,\"permission_expense_entries_create\":true,\"permission_expense_entries_view\":true,\"permission_expense_entries_export_data\":true,\"permission_expense_entries_edit\":true,\"permission_expense_entries_delete\":true,\"permission_dashboards_manage\":true,\"permission_dashboards_share\":true,\"permission_documents_view_global_documents\":true,\"permission_documents_manage_global_documents\":true,\"permission_gps_manage_devices\":true,\"permission_export_account_data\":true,\"permission_manage_subscription\":true,\"permission_manage_users\":true,\"recalls_module_enabled\":true,\"work_orders_navigation_enabled\":true,\"custom_fields_enabled\":true,\"custom_widgets_enabled\":true,\"saved_views_module_enabled\":true,\"vehicle_external_ids_enabled\":true,\"lifo_fifo_enabled\":false,\"fuel_settings_enabled\":true,\"fuel_cards_enabled\":false,\"edit_work_orders_number_permission_enabled\":true,\"property_management_enabled\":false,\"advanced_analytics_enabled\":false,\"imports_module_enabled\":true,\"groups_module_enabled\":true,\"issues_module_enabled\":true,\"user_permissions_module_enabled\":true,\"api_module_enabled\":true,\"inspections_module_enabled\":true,\"inspection_schedules_enabled\":true,\"places_module_enabled\":true,\"webhooks_module_enabled\":true,\"integration_links_module_enabled\":true,\"auto_integrate_module_enabled\":true,\"auto_integrate_customer_enabled\":false,\"password_requirements_module_enabled\":true,\"parts_kitting_enabled\":false,\"parts_labor_markup_module_enabled\":false,\"work_order_quoting_invoicing_module_enabled\":false,\"workflows_module_enabled\":true,\"tire_management_module_enabled\":false,\"vehicle_assignments_module_enabled\":true,\"vehicle_assignments_scheduling_enabled\":true,\"warranties_module_enabled\":false,\"parts_warranties_module_enabled\":false,\"vehicle_warranties_module_enabled\":false,\"work_orders_clock_in_out_enabled\":false,\"service_reminders_module_enabled\":true,\"translations_module_enabled\":true,\"equipment_module_enabled\":null,\"web_locale_enabled\":false,\"dashboard_module_enabled\":true,\"shop_integration_module_enabled\":true,\"vehicles_module_enabled\":true,\"contacts_module_enabled\":true,\"full_contact_details_enabled\":true,\"renewal_reminders_module_enabled\":true,\"fuel_entries_module_enabled\":true,\"fuel_cards_module_enabled\":true,\"custom_fields_module_enabled\":true,\"labels_module_enabled\":true,\"service_entries_module_enabled\":true,\"work_orders_module_enabled\":true,\"parts_and_inventory_module_enabled\":true,\"service_program_automation_enabled\":false,\"inventory_tracking_enabled\":false,\"advanced_inventory_valuation_methods_enabled\":false,\"purchase_orders_module_enabled\":false,\"motor_pool_v1_enabled\":false,\"advanced_sensor_capabilities_module_enabled\":true,\"tools_service_entries_v1_enabled\":null,\"standard_gps_integrations_module_enabled\":true,\"advanced_gps_integrations_module_enabled\":false,\"faults_module_enabled\":true,\"tools_reminders_v1_enabled\":null,\"archived_at\":null,\"current_account_name\":\"Drew Test\"}"
+        },
+        {
+          "name": "notification-panel-width-98a594da7d",
+          "value": "500"
+        }
+      ]
+    },
+    {
+      "origin": "https://updates.fleetio.com",
+      "localStorage": [
+        {
+          "name": "beacon_sid",
+          "value": "e87516f4a9d5c4916c8b9534e603aeb3"
+        },
+        {
+          "name": "boostersViewsMap",
+          "value": "{\"modal\":{\"id\":null,\"count\":0},\"bar\":{\"id\":null,\"count\":0},\"overlay\":{\"id\":null,\"count\":0},\"nps\":{\"id\":null,\"count\":0}}"
+        }
+      ]
+    },
+    {
+      "origin": "https://fleetio.my.site.com",
+      "localStorage": [
+        {
+          "name": "00Df4000003kdhK_WEB_STORAGE",
+          "value": "{}"
+        }
+      ]
+    },
+    {
+      "origin": "https://announcekit.co",
+      "localStorage": [
+        {
+          "name": "beacon_sid",
+          "value": "c8831e7cd272680e56f53130e6842c3f"
+        },
+        {
+          "name": "boostersViewsMap",
+          "value": "{\"modal\":{\"id\":null,\"count\":0},\"bar\":{\"id\":null,\"count\":0},\"overlay\":{\"id\":null,\"count\":0},\"nps\":{\"id\":null,\"count\":0}}"
+        }
+      ]
+    }
+  ]
+}

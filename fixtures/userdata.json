@@ -1,0 +1,27 @@
+{
+  "fleetManager": {
+    "email": "drewilliam13@gmail.com",
+    "password": "#Jzs2Eww",
+    "userId": "98a594da7d",
+    "vehicles": [
+      {
+        "name": "1100 [2018 Toyota Prius]"
+      }
+    ]
+  },
+  "operator": {
+    "email": "drewilliam13+operator@gmail.com",
+    "password": "fD%6BfN6",
+    "userId": ""
+  },
+  "viewer": {
+    "email": "drewilliam13+viewer@gmail.com",
+    "password": "sm^8TPcg",
+    "userId": ""
+  },
+  "technician": {
+    "email": "drewilliam13+technician@gmail.com",
+    "password": "4a^%R2^G",
+    "userId": ""
+  }
+}
